@@ -1,2 +1,1 @@
-# StoreFront-Capstone
-My library capstone project
+My capstone project

@@ -1,0 +1,451 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Catalog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-slate-800">
+  <nav class="bg-green-300 shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-green-900">Home Leaf Library</h1>
+      <ul class="flex gap-6 text-sm font-medium">
+        <li><a href="index.html" class="hover:text-slate-700">Home</a></li>
+        <li><a href="catalog.html" class="hover:text-slate-700">Catalog</a></li>
+        <li><a href="about.html" class="hover:text-slate-700">About</a></li>
+        <li><a href="notes.html" class="hover:text-slate-700">Notes</a></li>
+        <li><a href="contact.html" class="hover:text-red-700">Contact</a></li>
+        <li><a href="review.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Review</a></li>
+         <li><a href="newsletter.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Newsletter</a></li>
+          <li><a href="privacy.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="bg-white border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold">Book Catalog</h1>
+      <p class="mt-3 text-stone-600 max-w-2xl">
+        Browse our catalog by genre. Little Leaf Library features books across
+        classical, fiction, non fiction, romance, mystery, historical fiction, young adult, and children.
+      </p>
+    </div>
+  </header>
+
+  <!-- Catalog Grid -->
+  <main class="max-w-7xl mx-auto px-6 py-12">
+    <div id="catalogGrid" class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+
+      <!-- 1 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5 flex flex-col h-full">
+
+  <!-- Tag -->
+  <span class="inline-block w-fit text-xs font-semibold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">
+    Classical
+  </span>
+
+  <!-- Title -->
+  <h2 class="mt-3 text-xl font-bold leading-tight">
+    Pride and Prejudice
+  </h2>
+
+  <!-- Image -->
+  <img src="capstoneproject/images/mmycrou66mktp2.jpeg" alt="Pride and Prejudice" 
+  class="w-full h-48 object-cover mt-3 rounded-lg"
+  >
+
+  <!-- Author -->
+  <p class="text-sm text-stone-500 mt-2">
+    Jane Austen
+  </p>
+
+  <!-- Description -->
+  <p class="mt-2 text-sm text-stone-600 flex-grow">
+    A beloved classic about family, reputation, wit, and unexpected love.
+  </p>
+
+  <!-- Price + Rating -->
+  <div class="mt-4 flex justify-between items-center">
+    <span class="font-bold text-slate-800">FREE</span>
+    <span class="text-yellow-500">★★★★☆</span>
+  </div>
+
+  <!-- Button -->
+  <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">
+    Add to List
+  </button>
+
+</div>
+
+      <!-- 2 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">Classical</span>
+        <h2 class="mt-4 text-xl font-bold">Jane Eyre</h2>
+        <p class="text-sm text-stone-500">Charlotte Brontë</p>
+        <p class="mt-3 text-sm text-stone-600">A timeless story of resilience, independence, and emotional depth.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 3 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">Classical</span>
+        <h2 class="mt-4 text-xl font-bold">The Odyssey</h2>
+        <p class="text-sm text-stone-500">Homer</p>
+        <p class="mt-3 text-sm text-stone-600">An epic journey of courage, cunning, and homecoming.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 4 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">The Night Circus</h2>
+        <p class="text-sm text-stone-500">Erin Morgenstern</p>
+        <p class="mt-3 text-sm text-stone-600">A magical competition unfolds inside a mysterious traveling circus.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 5 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">The Goldfinch</h2>
+        <p class="text-sm text-stone-500">Donna Tartt</p>
+        <p class="mt-3 text-sm text-stone-600">A richly written novel of grief, art, survival, and fate.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 6 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-green-100 text-green-800 px-3 py-1 rounded-full">Non Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">Educated</h2>
+        <p class="text-sm text-stone-500">Tara Westover</p>
+        <p class="mt-3 text-sm text-stone-600">A powerful memoir about learning, transformation, and self-discovery.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 7 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-green-100 text-green-800 px-3 py-1 rounded-full">Non Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">The Immortal Life of Henrietta Lacks</h2>
+        <p class="text-sm text-stone-500">Rebecca Skloot</p>
+        <p class="mt-3 text-sm text-stone-600">The story behind one of the most important cell lines in medical history.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 8 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-pink-100 text-pink-800 px-3 py-1 rounded-full">Romance</span>
+        <h2 class="mt-4 text-xl font-bold">Beach Read</h2>
+        <p class="text-sm text-stone-500">Emily Henry</p>
+        <p class="mt-3 text-sm text-stone-600">A witty romance between two writers with opposite styles and hidden pain.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 9 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-pink-100 text-pink-800 px-3 py-1 rounded-full">Romance</span>
+        <h2 class="mt-4 text-xl font-bold">Book Lovers</h2>
+        <p class="text-sm text-stone-500">Emily Henry</p>
+        <p class="mt-3 text-sm text-stone-600">A bookish love story filled with chemistry, humor, and emotional honesty.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 10 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-slate-200 text-slate-800 px-3 py-1 rounded-full">Mystery</span>
+        <h2 class="mt-4 text-xl font-bold">The Silent Patient</h2>
+        <p class="text-sm text-stone-500">Alex Michaelides</p>
+        <p class="mt-3 text-sm text-stone-600">A psychological mystery about silence, obsession, and buried truth.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 11 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-slate-200 text-slate-800 px-3 py-1 rounded-full">Mystery</span>
+        <h2 class="mt-4 text-xl font-bold">Big Little Lies</h2>
+        <p class="text-sm text-stone-500">Liane Moriarty</p>
+        <p class="mt-3 text-sm text-stone-600">Secrets and tension build beneath a polished suburban surface.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 12 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-orange-100 text-orange-800 px-3 py-1 rounded-full">Historical Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">The Book Thief</h2>
+        <p class="text-sm text-stone-500">Markus Zusak</p>
+        <p class="mt-3 text-sm text-stone-600">A deeply moving story set in Nazi Germany, narrated by Death.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 13 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-orange-100 text-orange-800 px-3 py-1 rounded-full">Historical Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">Homegoing</h2>
+        <p class="text-sm text-stone-500">Yaa Gyasi</p>
+        <p class="mt-3 text-sm text-stone-600">A sweeping multigenerational story tracing family across continents and centuries.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 14 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-orange-100 text-orange-800 px-3 py-1 rounded-full">Historical Fiction</span>
+        <h2 class="mt-4 text-xl font-bold">The Nightingale</h2>
+        <p class="text-sm text-stone-500">Kristin Hannah</p>
+        <p class="mt-3 text-sm text-stone-600">A dramatic and emotional novel of courage, family, and resistance during war.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 15 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-violet-100 text-violet-800 px-3 py-1 rounded-full">Young Adult</span>
+        <h2 class="mt-4 text-xl font-bold">The Hate U Give</h2>
+        <p class="text-sm text-stone-500">Angie Thomas</p>
+        <p class="mt-3 text-sm text-stone-600">A powerful YA novel about voice, justice, identity, and community.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 16 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-violet-100 text-violet-800 px-3 py-1 rounded-full">Young Adult</span>
+        <h2 class="mt-4 text-xl font-bold">Children of Blood and Bone</h2>
+        <p class="text-sm text-stone-500">Tomi Adeyemi</p>
+        <p class="mt-3 text-sm text-stone-600">A fantasy-filled YA adventure with magic, danger, and destiny.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 17 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-violet-100 text-violet-800 px-3 py-1 rounded-full">Young Adult</span>
+        <h2 class="mt-4 text-xl font-bold">One of Us Is Lying</h2>
+        <p class="text-sm text-stone-500">Karen M. McManus</p>
+        <p class="mt-3 text-sm text-stone-600">A fast-paced YA mystery about secrets, suspicion, and truth.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 18 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full">Children</span>
+        <h2 class="mt-4 text-xl font-bold">Charlotte’s Web</h2>
+        <p class="text-sm text-stone-500">E. B. White</p>
+        <p class="mt-3 text-sm text-stone-600">A gentle and unforgettable story of friendship and love.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 19 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full">Children</span>
+        <h2 class="mt-4 text-xl font-bold">The Tale of Despereaux</h2>
+        <p class="text-sm text-stone-500">Kate DiCamillo</p>
+        <p class="mt-3 text-sm text-stone-600">A charming and brave tale of a small hero with a big heart.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★☆</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+      <!-- 20 -->
+      <div class="bg-white rounded-2xl shadow-md border border-stone-200 p-5">
+        <span class="inline-block text-xs font-semibold bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full">Children</span>
+        <h2 class="mt-4 text-xl font-bold">Matilda</h2>
+        <p class="text-sm text-stone-500">Roald Dahl</p>
+        <p class="mt-3 text-sm text-stone-600">A clever and magical children’s classic about books, bravery, and imagination.</p>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="font-bold text-slate-800">FREE</span>
+          <span class="text-yellow-500">★★★★★</span>
+        </div>
+        <button class="mt-4 w-full bg-slate-800 text-white py-2 rounded-lg hover:bg-slate-700 transition">Add to List</button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Quick View Modal -->
+  <div id="quickViewModal" class="fixed inset-0 bg-black/60 hidden items-center justify-center z-50 px-4">
+    <div class="bg-white w-full max-w-4xl rounded-3xl shadow-2xl overflow-hidden relative">
+      <button id="closeModal" class="absolute top-4 right-4 bg-white/90 hover:bg-white text-slate-800 rounded-full w-10 h-10 text-xl font-bold shadow">
+        ×
+      </button>
+
+      <div class="grid md:grid-cols-2">
+        <div class="bg-stone-100">
+          <img id="modalImage" src="" alt="Book cover" class="w-full h-full object-cover min-h-[320px]" />
+        </div>
+
+        <div class="p-8">
+          <span id="modalGenre" class="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4"></span>
+          <h2 id="modalTitle" class="text-3xl font-bold text-slate-900"></h2>
+          <p id="modalAuthor" class="text-stone-500 mt-2"></p>
+          <p id="modalDescription" class="text-stone-700 mt-5 leading-7"></p>
+
+          <div class="mt-6 flex justify-between items-center border-t border-stone-200 pt-5">
+            <span id="modalPrice" class="font-bold text-slate-900"></span>
+            <span id="modalRating" class="text-yellow-500 text-lg"></span>
+          </div>
+
+          <button class="mt-6 w-full bg-slate-800 text-white py-3 rounded-xl hover:bg-slate-700 transition">
+            Add to List
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-green-400/90 backdrop-blur-md text-white py-6 mt-10">
+    <div class="text-center">
+      <p>&copy; 2026 Home Leaf Library. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const cards = document.querySelectorAll("#catalogGrid > div");
+    const modal = document.getElementById("quickViewModal");
+    const closeModal = document.getElementById("closeModal");
+
+    const modalImage = document.getElementById("modalImage");
+    const modalGenre = document.getElementById("modalGenre");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalAuthor = document.getElementById("modalAuthor");
+    const modalDescription = document.getElementById("modalDescription");
+    const modalPrice = document.getElementById("modalPrice");
+    const modalRating = document.getElementById("modalRating");
+
+    function getGenreClasses(genre) {
+      const map = {
+        "Classical": "bg-amber-100 text-amber-800",
+        "Fiction": "bg-blue-100 text-blue-800",
+        "Non Fiction": "bg-green-100 text-green-800",
+        "Romance": "bg-pink-100 text-pink-800",
+        "Mystery": "bg-slate-200 text-slate-800",
+        "Historical Fiction": "bg-orange-100 text-orange-800",
+        "Young Adult": "bg-violet-100 text-violet-800",
+        "Children": "bg-yellow-100 text-yellow-800"
+      };
+      return map[genre] || "bg-stone-100 text-stone-800";
+    }
+
+    cards.forEach((card) => {
+      const genre = card.querySelector("span").textContent.trim();
+      const title = card.querySelector("h2").textContent.trim();
+      const author = card.querySelectorAll("p")[0].textContent.trim();
+      const description = card.querySelectorAll("p")[1].textContent.trim();
+      const price = card.querySelector(".font-bold.text-slate-800").textContent.trim();
+      const rating = card.querySelector(".text-yellow-500").textContent.trim();
+
+      card.classList.add("overflow-hidden", "hover:shadow-xl", "transition", "duration-300");
+
+      const image = document.createElement("img");
+      image.src = `https://placehold.co/600x800/e7f7ef/1f2937?text=${encodeURIComponent(title)}`;
+      image.alt = title;
+      image.className = "w-full h-56 object-cover rounded-xl mb-4";
+
+      card.prepend(image);
+
+      const quickViewBtn = document.createElement("button");
+      quickViewBtn.textContent = "Quick View";
+      quickViewBtn.className =
+        "mt-3 w-full bg-green-300 text-green-950 py-2 rounded-lg hover:bg-green-400 transition font-semibold";
+
+      const addButton = card.querySelector("button");
+      addButton.before(quickViewBtn);
+
+      quickViewBtn.addEventListener("click", () => {
+        modalImage.src = image.src;
+        modalImage.alt = title;
+        modalGenre.textContent = genre;
+        modalGenre.className = `inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4 ${getGenreClasses(genre)}`;
+        modalTitle.textContent = title;
+        modalAuthor.textContent = author;
+        modalDescription.textContent = description;
+        modalPrice.textContent = price;
+        modalRating.textContent = rating;
+
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      });
+    });
+
+    closeModal.addEventListener("click", () => {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+    });
+  </script>
+</body>
+</html>
