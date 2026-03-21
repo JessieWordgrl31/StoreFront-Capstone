@@ -7,25 +7,28 @@
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-green-100">
+  <!-- Navigation Bar-made changes to code line 11-12-mobile responsive-->
 <nav class="bg-green-300 shadow-md">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-    <h1 class="text-2xl font-bold text-green-900">Home Leaf Library</h1>
- <ul class="flex gap-6 text-sm font-medium">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-row justify-between items-center">
+    
+    <!-- Logo -->
+    <h1 class="text-2xl font-bold text-green-900">
+      Home Leaf Library
+    </h1>
+
+    <!-- Links make change to the newsletter and privacy links to take out bold line--> 
+    <ul class="flex flex-row gap-6 text-sm font-medium">
       <li><a href="index.html" class="hover:text-slate-700">Home</a></li>
       <li><a href="catalog.html" class="hover:text-slate-700">Catalog</a></li>
       <li><a href="about.html" class="hover:text-slate-700">About</a></li>
       <li><a href="notes.html" class="hover:text-slate-700">Notes</a></li>
       <li><a href="contact.html" class="hover:text-red-700">Contact</a></li>
       <li><a href="review.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Review</a></li>
-       <li><a href="newsletter.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Newsletter</a></li>
-          <li><a href="privacy.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Privacy Policy</a></li>
-          <nav class="bg-green-300 shadow-md">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-
-    
+      <li><a href="newsletter.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Newsletter</a></li>
+      <li><a href="privacy.html" class="text-green-900 font-bold border-b-2 border-green-900 pb-1">Privacy Policy</a></li>
     </ul>
-  </div>
 
+  </div>
 </nav>
 
 <header> 
@@ -50,7 +53,7 @@
  
 
 
-  <!-- Tailwind CSS -->
+  <!-- Tailwind CSS  Continue to think about tailwind like legos all different sizes and colors but have specific usages based on placement/function-->
   <script src="https://cdn.tailwindcss.com"></script>
 
   
@@ -72,6 +75,7 @@
   </section>
 
   <!-- Product Listings -->
+   <!--Problem solved: changing the i icon to img tag copy and paste into img src field to be able add the picutres in, success-->
   <section class="max-w-7xl mx-auto px-6 py-14">
     <div class="flex items-center justify-between mb-8">
       <div>
@@ -85,7 +89,7 @@
       <!-- 1 Classical -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-amber-50 flex items-center justify-center">
-          <i class="fa-solid fa-landmark text-7xl text-amber-700"></i>
+          <img src="images/mmycrou66mktp2.jpeg" alt="Classical Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Classical</p>
@@ -112,7 +116,7 @@
       <!-- 2 Fiction -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-blue-50 flex items-center justify-center">
-          <i class="fa-solid fa-book-open text-7xl text-blue-700"></i>
+          <img src="images/mn0cjaav45e0iz.jpeg" alt="Fiction Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Fiction</p>
@@ -139,7 +143,7 @@
       <!-- 3 Non Fiction -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-emerald-50 flex items-center justify-center">
-          <i class="fa-solid fa-lightbulb text-7xl text-emerald-700"></i>
+          <img src="images/A_casual_photo_A_casual_photo_.jpeg" alt="Non Fiction Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Non Fiction</p>
@@ -166,7 +170,7 @@
       <!-- 4 Romance -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-rose-50 flex items-center justify-center">
-          <i class="fa-solid fa-heart text-7xl text-rose-600"></i>
+          <img src="images/mn0cyrjdrqoh51.jpeg" alt="Romance Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Romance</p>
@@ -193,7 +197,7 @@
       <!-- 5 Mystery -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-slate-100 flex items-center justify-center">
-          <i class="fa-solid fa-user-secret text-7xl text-slate-700"></i>
+          <img src="images/mn0d9bg0midfgb.jpeg" alt="Mystery Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Mystery</p>
@@ -220,7 +224,7 @@
       <!-- 6 Historical Fiction -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-orange-50 flex items-center justify-center">
-          <i class="fa-solid fa-hourglass-half text-7xl text-orange-700"></i>
+          <img src="images/mn0dhdmszmmyyv.jpeg" alt="Historical Fiction Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Historical Fiction</p>
@@ -247,7 +251,7 @@
       <!-- 7 Young Adult -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-violet-50 flex items-center justify-center">
-          <i class="fa-solid fa-feather-pointed text-7xl text-violet-700"></i>
+          <img src="images/mn0dlxfj8o2a5z.jpeg" alt="Young Adult Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Young Adult</p>
@@ -274,7 +278,7 @@
       <!-- 8 Children -->
       <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 hover:shadow-lg transition">
         <div class="h-56 bg-yellow-50 flex items-center justify-center">
-          <i class="fa-solid fa-child-reaching text-7xl text-yellow-600"></i>
+          <img src="images/mn0dxi3g75j1ax.jpeg" alt="Children Book" class="h-full w-full object-cover">
         </div>
         <div class="p-5">
           <p class="text-sm text-stone-500">Children</p>

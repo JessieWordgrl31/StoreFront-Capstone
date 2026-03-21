@@ -77,7 +77,7 @@ Category Pages → View books by genre
 Contact → Submit a message
 
 🧠 What I Learned
-
+Change the icon tag to img tag c/p add alt name etc.
 How to structure a multi-page website
 
 Using Tailwind utility classes for styling
@@ -96,7 +96,7 @@ Store user-selected books in local storage
 
 Add search and filter features
 
-Improve accessibility (ARIA labels, etc.)
+Improve accessibility 
 
 Connect to a backend for real data
 
@@ -105,4 +105,3 @@ Connect to a backend for real data
 Jessica
 Aspiring Software Developer | Frontend Projects
 
-📄 License
